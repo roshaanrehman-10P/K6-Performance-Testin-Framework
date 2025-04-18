@@ -13,7 +13,6 @@ yarn-error.log*
 
 # K6 result files
 results/
-*.json
 *.html
 *.csv
 
