@@ -12,25 +12,6 @@ Features
 - Clean summary output from K6
 - Easily extendable for more endpoints or scenarios
 
-Folder Structure
-----------------
-K6-Performance-Testing-Framework/
-│
-├── config/
-│   └── config.js              # Central configuration file
-│
-├── data/
-│   ├── loginBody.json         # Request body for POST /login
-│   ├── putBody.json           # Request body for PUT /users/2
-│   └── patchBody.json         # Request body for PATCH /users/2
-│
-├── scripts/
-│   ├── suite-all.js           # Entry point: runs all test files
-│   ├── login-post.js          # POST /login test
-│   ├── get-user.js            # GET /users/2 test
-│   ├── put-user.js            # PUT /users/2 test
-│   └── patch-user.js          # PATCH /users/2 test
-
 Usage Instructions
 ------------------
 
